@@ -1,182 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chapter 5 – Lesson 3 Quiz: Applying Cis–Trans and E–Z</title>
-
 <style>
-  body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    background: linear-gradient(135deg, #e8f9f1, #f7faff);
-    margin: 0;
-    padding: 40px 20px;
-    color: #222;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 100vh;
-  }
-
-  .quiz-container {
-    background: #ffffff;
-    border-radius: 18px;
-    padding: 40px 50px;
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
-    width: 95%;
-    max-width: 850px;
-    text-align: center;
-  }
-
-  * { box-sizing: border-box; }
-  .choice:focus-visible, button:focus-visible { outline: 3px solid #ad7115; outline-offset: 3px; }
-  .choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
-  .choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
-  .choice:disabled { opacity: 1; cursor: default; }
-  .quiz-btn:disabled { opacity: .5; cursor: not-allowed; }
-  h2 {
-    color: #136f63;
-    margin-bottom: 25px;
-    font-size: 1.8em;
-  }
-
-  /* Progress */
-  .progress-text {
-    text-align: right;
-    font-size: 0.95em;
-    color: #174ea6;
-    margin-bottom: 10px;
-    font-weight: 600;
-  }
-  .progress-wrapper {
-    background: #e9f5ef;
-    border-radius: 8px;
-    height: 14px;
-    width: 100%;
-    margin-bottom: 25px;
-    overflow: hidden;
-  }
-  .progress-bar {
-    height: 100%;
-    background: linear-gradient(to right, #136f63, #2b7de9);
-    width: 0%;
-    transition: width 0.4s ease;
-  }
-
-  /* Question */
-  .question {
-    font-size: 1.3em;
-    font-weight: 600;
-    color: #174ea6;
-    margin-bottom: 20px;
-  }
-  .choices {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-bottom: 25px;
-  }
-  .choice {
-    background: #e8ecf8;
-    border: none;
-    border-radius: 10px;
-    padding: 14px 18px;
-    text-align: left;
-    cursor: pointer;
-    font-size: 1.05em;
-    transition: 0.2s;
-  }
-  .choice:hover { background: #d3dbf8; transform: translateY(-2px); }
-  .choice.selected { background: #174ea6; color: #fff; transform: scale(1.02); }
-
-  .explanation {
-    background: #eef3ff;
-    border-radius: 10px;
-    padding: 14px 18px;
-    margin-top: 10px;
-    display: none;
-    text-align: left;
-    font-size: 1.05em;
-  }
-
-  /* Buttons */
-  .next-btn {
-    background: #136f63;
-    color: #fff;
-    border: none;
-    padding: 12px 26px;
-    border-radius: 10px;
-    font-size: 1.05em;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.2s;
-    margin-top: 15px;
-  }
-  .next-btn:hover { background: #0f5b52; }
-
-  /* Result */
-  .result {
-    font-size: 1.4em;
-    font-weight: bold;
-    color: #174ea6;
-    margin-top: 12px;
-  }
-  .stars {
-    font-size: 2.5em;
-    margin-top: 10px;
-  }
-
-  .quiz-nav {
-    margin-top: 25px;
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    flex-wrap: wrap;
-  }
-  .quiz-btn {
-    background: #e8ecf8;
-    color: #174ea6;
-    border: none;
-    border-radius: 8px;
-    padding: 10px 20px;
-    cursor: pointer;
-    font-size: 0.95em;
-    transition: 0.2s;
-  }
-  .quiz-btn:hover { background: #d3dbf8; transform: translateY(-2px); }
-  .quiz-btn.primary { background: #136f63; color: #fff; }
-  .quiz-btn.primary:hover { background: #0f5b52; }
-
-  @media(max-width:600px){
-    .quiz-container { padding: 25px; }
-    .question { font-size: 1.15em; }
-    .stars { font-size: 2em; }
-  }
-.choice.correct { background: #e1ecff; color: #123c80; border: 2px solid #174ea6; }
-.choice.incorrect { background: #fde9ed; color: #8a1d2a; border: 2px solid #b22b3b; }
+  :root{--green:#136f63;--blue:#174ea6;--red:#a82332;--ink:#24323d;--muted:#536575}
+  *{box-sizing:border-box}body{font-family:"Segoe UI",Arial,sans-serif;background:linear-gradient(135deg,#e8f9f1,#f7faff);margin:0;padding:32px 20px;color:var(--ink);min-height:100vh;line-height:1.6;font-size:18px}
+  .quiz-container{background:#fff;border-radius:18px;padding:34px 40px;box-shadow:0 8px 28px #00000012;width:100%;max-width:900px;margin:0 auto}
+  .eyebrow{font-size:.75em;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}h1{color:var(--green);font-size:clamp(1.5rem,3.5vw,2rem);line-height:1.25;margin:10px 0 12px}h2{line-height:1.45}h3{line-height:1.4}.instructions{font-size:.9em;color:var(--muted);margin:0 0 22px}.instructions strong{color:var(--ink)}
+  .progress-text{font-size:.85em;color:var(--blue);font-weight:600;margin:0 0 8px}.progress-wrapper{background:#e9f5ef;border-radius:8px;height:12px;width:100%;margin-bottom:24px;overflow:hidden}.progress-bar{height:100%;background:linear-gradient(to right,var(--green),#2b7de9);width:0;transition:width .25s ease}
+  .question{font-size:1.18em;color:var(--blue);margin:0 0 20px}.choices{display:flex;flex-direction:column;gap:12px;margin-bottom:20px}.choice{display:flex;align-items:flex-start;gap:12px;width:100%;padding:14px 16px;border:2px solid transparent;border-radius:10px;background:#eef1fb;color:var(--ink);text-align:left;font:inherit;line-height:1.5;cursor:pointer;overflow-wrap:anywhere}.letter{font-weight:750;color:var(--blue);flex-shrink:0}.choice-body{flex:1;min-width:0}.choice-label{display:block}.choice:hover:not(:disabled){background:#dfe7fb;border-color:#a9bde4}.choice:disabled{cursor:default;opacity:1}.choice.correct{background:#e7efff;border-color:var(--blue);color:#113e83}.choice.incorrect{background:#fdecef;border-color:var(--red);color:#8c1d29}.choice.incorrect .letter{color:var(--red)}.choice-status{font-size:.8em;font-weight:750;display:block;margin-top:7px}.choice-status:empty{display:none}
+  .explanation{padding:18px;border:1px solid #b9cee9;border-left:5px solid var(--blue);border-radius:10px;background:#f2f6ff;margin:18px 0}.explanation.incorrect-feedback{border-left-color:var(--red)}.explanation h3{font-size:1em;margin:0 0 8px}.explanation p{margin:8px 0}.correct-answer{font-weight:700;color:var(--blue)}.small{font-size:.85em;color:var(--muted)}
+  button{touch-action:manipulation}.next-btn,.quiz-btn{border:0;border-radius:9px;padding:12px 22px;font:650 .95em "Segoe UI",Arial,sans-serif;cursor:pointer;min-height:46px}.next-btn,.quiz-btn.primary{background:var(--green);color:#fff}.next-btn:hover:not(:disabled),.quiz-btn.primary:hover:not(:disabled){background:#0f5b52}.next-row{text-align:right}.quiz-btn{background:#e8ecf8;color:var(--blue)}.quiz-btn:hover:not(:disabled){background:#d7e1f8}.quiz-btn:disabled{opacity:.5;cursor:not-allowed}.quiz-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:24px 0}.quiz-result-panel{text-align:center}.quiz-result-panel h2{color:var(--blue);font-size:1.45em;margin:12px 0}.stars{color:#a56a00;font-size:2.4em;letter-spacing:6px;line-height:1.3}.result-status{font-weight:700}.save-status{font-size:.85em;background:#f1f6fa;padding:12px;border-radius:8px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.9em}caption{text-align:left;font-weight:700;color:var(--green);margin-bottom:8px}th,td{padding:11px 12px;border-bottom:1px solid #dde5ed;text-align:left}thead th{background:#f2f6fd;color:var(--blue)}
+  details{margin:12px 0;border:1px solid #d7e1e9;border-radius:9px;padding:12px 16px}summary{cursor:pointer;font-weight:650;color:var(--green)}.review-question{font-weight:650}.review-choice{font-size:.9em}.review-answer{border-left:4px solid var(--blue);padding-left:12px}.review-section h3{color:var(--green)}.review-section p{margin:10px 0}.footer-note{font-size:.8em;color:var(--muted);text-align:center;margin:20px 0 0}
+  [hidden]{display:none!important}:focus-visible{outline:3px solid #b36c0c;outline-offset:4px}.question:focus,.quiz-result-panel h2:focus{outline:none}
+  .evidence{margin:0 0 20px}.evidence table{margin-top:0}.evidence caption{font-size:.85em;color:var(--muted);font-weight:400}.evidence td,.evidence th{vertical-align:top}
+  @media(max-width:600px){body{padding:16px 10px;font-size:17px}.quiz-container{padding:24px 18px;border-radius:14px}.choice{padding:12px;gap:10px}.quiz-nav{flex-direction:column}.quiz-nav button{width:100%}.question{font-size:1.1em}.next-btn{width:100%}th,td{padding:9px 8px}}
+  @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
-
 <body>
-
-<div class="quiz-container">
-  <h2>Lesson 3 Quiz – Applying Cis–Trans and E–Z</h2>
-
-  <p>10 questions · Pass: 8/10 (80% required). Choose one answer; your first choice is final. Read the explanation before continuing.</p>
-  <div id="progressText" class="progress-text">Question 1 of 10</div>
-  <div class="progress-wrapper"><div id="progressBar" class="progress-bar"></div></div>
-
+<main class="quiz-container" aria-labelledby="quizTitle">
+  <div class="eyebrow">LearnTrack · Organic Chemistry · Chapter 5 · Lesson 3</div>
+  <h1 id="quizTitle">Applying Cis–Trans and E–Z — Quiz</h1>
+  <p class="instructions" id="instructions"><strong>10 questions · Pass: 8/10 (80%).</strong> Choose one answer. Your first choice is final for that question; read the feedback before continuing. Each question is worth one point.</p>
+  <p class="progress-text" id="progressText">Question 1 of 10 · 0 answered</p>
+  <div class="progress-wrapper" id="progressMeter" role="progressbar" aria-label="Questions answered" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><div class="progress-bar" id="progressBar"></div></div>
   <div id="quizBox"></div>
-  <button id="nextBtn" class="next-btn" style="display:none;">Next</button>
-</div>
-
+  <div class="next-row"><button type="button" id="nextBtn" class="next-btn" hidden disabled>Next Question →</button></div>
+  <p class="footer-note">Stars: 100% = 3 · 90% = 2 · 80% = 1 · below 80% = 0</p>
+  <noscript><p>This quiz requires JavaScript to show questions and record your choices.</p></noscript>
+</main>
 <script>
-/* ============================
-     QUIZ DATA
-============================= */
-
+'use strict';
+// Fixed order: 10 original Chapter 5 Lesson 3 questions.
+// Integration contract retained: quizResult {score, passed}, quizBack, quizNextLesson.
 const quizData = [
   {
+    "id": "c5l3q01",
+    "topic": "Applying Cis–Trans and E–Z",
     "q": "Which alkene can have E/Z stereoisomers?",
     "c": [
       "CH₂=CH₂",
@@ -184,10 +47,18 @@ const quizData = [
       "CH₃–CH=CH–CH₃",
       "CH₂=C(CH₃)₂"
     ],
-    "a": 2,
-    "e": "In but-2-ene each C=C carbon has H and CH₃, so each end has two different groups. The other options have two identical substituents on at least one double-bond carbon."
+    a: 2,
+    "e": "In but-2-ene each C=C carbon has H and CH₃, so each end has two different groups. The other options have two identical substituents on at least one double-bond carbon.",
+    "why": [
+      "In but-2-ene each C=C carbon has H and CH₃, so each end has two different groups. The other options have two identical substituents on at least one double-bond carbon.",
+      "In but-2-ene each C=C carbon has H and CH₃, so each end has two different groups. The other options have two identical substituents on at least one double-bond carbon.",
+      "In but-2-ene each C=C carbon has H and CH₃, so each end has two different groups. The other options have two identical substituents on at least one double-bond carbon.",
+      "In but-2-ene each C=C carbon has H and CH₃, so each end has two different groups. The other options have two identical substituents on at least one double-bond carbon."
+    ]
   },
   {
+    "id": "c5l3q02",
+    "topic": "Applying Cis–Trans and E–Z",
     "q": "Which cis–trans name describes the but-2-ene shown?<svg style=\"display:block;width:100%;max-width:440px;height:auto;margin:12px auto\" viewBox=\"0 0 500 260\" role=\"img\" aria-labelledby=\"alk1t alk1d\"><title id=\"alk1t\">semi-displayed structural formula</title><desc id=\"alk1d\">A central C double bond C. On the left: CH₃ above and H below. On the right: CH₃ above and H below.</desc><g stroke=\"#136f63\" stroke-width=\"3\" fill=\"none\"><line x1=\"198\" y1=\"126\" x2=\"302\" y2=\"126\"/><line x1=\"198\" y1=\"134\" x2=\"302\" y2=\"134\"/></g><g fill=\"#174ea6\" font-size=\"21\" text-anchor=\"middle\"><text x=\"184\" y=\"138\">C</text><text x=\"316\" y=\"138\">C</text></g><line x1=\"169.6\" y1=\"117.6\" x2=\"134.4\" y2=\"87.4\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"120\" y=\"82\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">CH₃</text><line x1=\"169.6\" y1=\"142.4\" x2=\"134.4\" y2=\"172.6\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"120\" y=\"192\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">H</text><line x1=\"330.4\" y1=\"117.6\" x2=\"365.6\" y2=\"87.4\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"380\" y=\"82\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">CH₃</text><line x1=\"330.4\" y1=\"142.4\" x2=\"365.6\" y2=\"172.6\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"380\" y=\"192\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">H</text></svg>",
     "c": [
       "trans-but-2-ene",
@@ -195,10 +66,18 @@ const quizData = [
       "cis-but-1-ene",
       "trans-but-1-ene"
     ],
-    "a": 1,
-    "e": "The two CH₃ groups lie on the same side of the C=C, so this drawing represents cis-but-2-ene."
+    a: 1,
+    "e": "The two CH₃ groups lie on the same side of the C=C, so this drawing represents cis-but-2-ene.",
+    "why": [
+      "The two CH₃ groups lie on the same side of the C=C, so this drawing represents cis-but-2-ene.",
+      "The two CH₃ groups lie on the same side of the C=C, so this drawing represents cis-but-2-ene.",
+      "The two CH₃ groups lie on the same side of the C=C, so this drawing represents cis-but-2-ene.",
+      "The two CH₃ groups lie on the same side of the C=C, so this drawing represents cis-but-2-ene."
+    ]
   },
   {
+    "id": "c5l3q03",
+    "topic": "Applying Cis–Trans and E–Z",
     "q": "Which complete description matches the skeletal formula?<svg style=\"display:block;width:100%;max-width:440px;height:auto;margin:12px auto\" viewBox=\"0 0 500 260\" role=\"img\" aria-labelledby=\"alk4t alk4d\"><title id=\"alk4t\">skeletal formula</title><desc id=\"alk4d\">A central C double bond C. On the left: CH₃ above and H below. On the right: H above and CH₃ below.</desc><g stroke=\"#136f63\" stroke-width=\"3\" fill=\"none\"><line x1=\"184\" y1=\"130\" x2=\"316\" y2=\"130\"/><line x1=\"190\" y1=\"137\" x2=\"310\" y2=\"137\"/></g><line x1=\"184.0\" y1=\"130.0\" x2=\"120.0\" y2=\"75.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"184.0\" y1=\"130.0\" x2=\"134.4\" y2=\"172.6\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"120\" y=\"192\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">H</text><line x1=\"316.0\" y1=\"130.0\" x2=\"365.6\" y2=\"87.4\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"380\" y=\"82\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">H</text><line x1=\"316.0\" y1=\"130.0\" x2=\"380.0\" y2=\"185.0\" stroke=\"#136f63\" stroke-width=\"3\"/></svg>",
     "c": [
       "cis and (Z)-but-2-ene",
@@ -206,10 +85,18 @@ const quizData = [
       "cis and (E)-but-2-ene",
       "trans and (E)-but-2-ene"
     ],
-    "a": 3,
-    "e": "The line ends are methyl groups on opposite sides, making the structure trans. Methyl outranks H at each end, so the higher-priority groups are opposite and the configuration is E."
+    a: 3,
+    "e": "The line ends are methyl groups on opposite sides, making the structure trans. Methyl outranks H at each end, so the higher-priority groups are opposite and the configuration is E.",
+    "why": [
+      "The line ends are methyl groups on opposite sides, making the structure trans. Methyl outranks H at each end, so the higher-priority groups are opposite and the configuration is E.",
+      "The line ends are methyl groups on opposite sides, making the structure trans. Methyl outranks H at each end, so the higher-priority groups are opposite and the configuration is E.",
+      "The line ends are methyl groups on opposite sides, making the structure trans. Methyl outranks H at each end, so the higher-priority groups are opposite and the configuration is E.",
+      "The line ends are methyl groups on opposite sides, making the structure trans. Methyl outranks H at each end, so the higher-priority groups are opposite and the configuration is E."
+    ]
   },
   {
+    "id": "c5l3q04",
+    "topic": "Applying Cis–Trans and E–Z",
     "q": "When ranking –CH₂CH₃ and –CH₃ attached to the same C=C carbon, which has higher CIP priority?",
     "c": [
       "–CH₂CH₃",
@@ -217,10 +104,18 @@ const quizData = [
       "They always tie because both attach through carbon",
       "Neither group can be ranked"
     ],
-    "a": 0,
-    "e": "The directly attached atoms are both C. Compare the next atoms: ethyl has [C,H,H] and methyl [H,H,H]. Carbon outranks hydrogen, so ethyl wins."
+    a: 0,
+    "e": "The directly attached atoms are both C. Compare the next atoms: ethyl has [C,H,H] and methyl [H,H,H]. Carbon outranks hydrogen, so ethyl wins.",
+    "why": [
+      "The directly attached atoms are both C. Compare the next atoms: ethyl has [C,H,H] and methyl [H,H,H]. Carbon outranks hydrogen, so ethyl wins.",
+      "The directly attached atoms are both C. Compare the next atoms: ethyl has [C,H,H] and methyl [H,H,H]. Carbon outranks hydrogen, so ethyl wins.",
+      "The directly attached atoms are both C. Compare the next atoms: ethyl has [C,H,H] and methyl [H,H,H]. Carbon outranks hydrogen, so ethyl wins.",
+      "The directly attached atoms are both C. Compare the next atoms: ethyl has [C,H,H] and methyl [H,H,H]. Carbon outranks hydrogen, so ethyl wins."
+    ]
   },
   {
+    "id": "c5l3q05",
+    "topic": "Applying Cis–Trans and E–Z",
     "q": "Assign E or Z to the double bond in the structure shown.<svg viewBox=\"0 0 420 210\" role=\"img\" aria-label=\"Two double-bonded carbons: on the left chlorine is above and bromine below; on the right fluorine is above and iodine below.\" style=\"display:block;width:100%;max-width:420px;height:auto;margin:12px auto\"><g stroke=\"#136f63\" stroke-width=\"3\" fill=\"none\"><path d=\"M170 100 H250 M170 108 H250 M160 94 L117 60 M160 115 L117 149 M260 94 L303 60 M260 115 L303 149\"/></g><g fill=\"#174ea6\" font-size=\"23\" text-anchor=\"middle\"><text x=\"155\" y=\"111\">C</text><text x=\"265\" y=\"111\">C</text><text x=\"103\" y=\"58\">Cl</text><text x=\"103\" y=\"171\">Br</text><text x=\"316\" y=\"58\">F</text><text x=\"316\" y=\"171\">I</text></g></svg>",
     "c": [
       "E",
@@ -228,10 +123,18 @@ const quizData = [
       "No E/Z: all four groups are different",
       "No E/Z: both ends contain halogens"
     ],
-    "a": 1,
-    "e": "Br outranks Cl on the left and I outranks F on the right. Both higher-priority groups are below the C=C, so the configuration is Z."
+    a: 1,
+    "e": "Br outranks Cl on the left and I outranks F on the right. Both higher-priority groups are below the C=C, so the configuration is Z.",
+    "why": [
+      "Br outranks Cl on the left and I outranks F on the right. Both higher-priority groups are below the C=C, so the configuration is Z.",
+      "Br outranks Cl on the left and I outranks F on the right. Both higher-priority groups are below the C=C, so the configuration is Z.",
+      "Br outranks Cl on the left and I outranks F on the right. Both higher-priority groups are below the C=C, so the configuration is Z.",
+      "Br outranks Cl on the left and I outranks F on the right. Both higher-priority groups are below the C=C, so the configuration is Z."
+    ]
   },
   {
+    "id": "c5l3q06",
+    "topic": "Applying Cis–Trans and E–Z",
     "q": "What is the E/Z designation of this structure?<svg style=\"display:block;width:100%;max-width:440px;height:auto;margin:12px auto\" viewBox=\"0 0 500 260\" role=\"img\" aria-labelledby=\"alk9t alk9d\"><title id=\"alk9t\">semi-displayed structural formula</title><desc id=\"alk9d\">A central C double bond C. On the left: CH₃ above and H below. On the right: CH₃ above and CH₂CH₃ below.</desc><g stroke=\"#136f63\" stroke-width=\"3\" fill=\"none\"><line x1=\"198\" y1=\"126\" x2=\"302\" y2=\"126\"/><line x1=\"198\" y1=\"134\" x2=\"302\" y2=\"134\"/></g><g fill=\"#174ea6\" font-size=\"21\" text-anchor=\"middle\"><text x=\"184\" y=\"138\">C</text><text x=\"316\" y=\"138\">C</text></g><line x1=\"169.6\" y1=\"117.6\" x2=\"134.4\" y2=\"87.4\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"120\" y=\"82\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">CH₃</text><line x1=\"169.6\" y1=\"142.4\" x2=\"134.4\" y2=\"172.6\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"120\" y=\"192\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">H</text><line x1=\"330.4\" y1=\"117.6\" x2=\"365.6\" y2=\"87.4\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"380\" y=\"82\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">CH₃</text><line x1=\"330.4\" y1=\"142.4\" x2=\"365.6\" y2=\"172.6\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"380\" y=\"192\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">CH₂CH₃</text></svg>",
     "c": [
       "Z, because the methyl groups are together",
@@ -239,10 +142,18 @@ const quizData = [
       "E, because the higher-priority groups are opposite",
       "No E/Z, because carbon appears on both ends"
     ],
-    "a": 2,
-    "e": "On the left CH₃ outranks H; on the right ethyl outranks methyl. These higher-priority groups lie on opposite sides, so this is E."
+    a: 2,
+    "e": "On the left CH₃ outranks H; on the right ethyl outranks methyl. These higher-priority groups lie on opposite sides, so this is E.",
+    "why": [
+      "On the left CH₃ outranks H; on the right ethyl outranks methyl. These higher-priority groups lie on opposite sides, so this is E.",
+      "On the left CH₃ outranks H; on the right ethyl outranks methyl. These higher-priority groups lie on opposite sides, so this is E.",
+      "On the left CH₃ outranks H; on the right ethyl outranks methyl. These higher-priority groups lie on opposite sides, so this is E.",
+      "On the left CH₃ outranks H; on the right ethyl outranks methyl. These higher-priority groups lie on opposite sides, so this is E."
+    ]
   },
   {
+    "id": "c5l3q07",
+    "topic": "Applying Cis–Trans and E–Z",
     "q": "The methyl groups in this structure are cis. Which E/Z designation is correct?<svg style=\"display:block;width:100%;max-width:440px;height:auto;margin:12px auto\" viewBox=\"0 0 500 260\" role=\"img\" aria-labelledby=\"alk14t alk14d\"><title id=\"alk14t\">skeletal formula</title><desc id=\"alk14d\">A central C double bond C. On the left: CH₃ above and Cl below. On the right: CH₃ above and H below.</desc><g stroke=\"#136f63\" stroke-width=\"3\" fill=\"none\"><line x1=\"184\" y1=\"130\" x2=\"316\" y2=\"130\"/><line x1=\"190\" y1=\"137\" x2=\"310\" y2=\"137\"/></g><line x1=\"184.0\" y1=\"130.0\" x2=\"120.0\" y2=\"75.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"184.0\" y1=\"130.0\" x2=\"134.4\" y2=\"172.6\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"120\" y=\"192\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">Cl</text><line x1=\"316.0\" y1=\"130.0\" x2=\"380.0\" y2=\"75.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"316.0\" y1=\"130.0\" x2=\"365.6\" y2=\"172.6\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"380\" y=\"192\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">H</text></svg>",
     "c": [
       "Z: cis always means Z",
@@ -250,10 +161,18 @@ const quizData = [
       "Neither E nor Z: methyl occurs at both ends",
       "Neither E nor Z: chlorine is present"
     ],
-    "a": 1,
-    "e": "Cl outranks CH₃ on the left, while CH₃ outranks H on the right. These groups are opposite: E. Cis describes the two methyl groups; it need not mean Z."
+    a: 1,
+    "e": "Cl outranks CH₃ on the left, while CH₃ outranks H on the right. These groups are opposite: E. Cis describes the two methyl groups; it need not mean Z.",
+    "why": [
+      "Cl outranks CH₃ on the left, while CH₃ outranks H on the right. These groups are opposite: E. Cis describes the two methyl groups; it need not mean Z.",
+      "Cl outranks CH₃ on the left, while CH₃ outranks H on the right. These groups are opposite: E. Cis describes the two methyl groups; it need not mean Z.",
+      "Cl outranks CH₃ on the left, while CH₃ outranks H on the right. These groups are opposite: E. Cis describes the two methyl groups; it need not mean Z.",
+      "Cl outranks CH₃ on the left, while CH₃ outranks H on the right. These groups are opposite: E. Cis describes the two methyl groups; it need not mean Z."
+    ]
   },
   {
+    "id": "c5l3q08",
+    "topic": "Applying Cis–Trans and E–Z",
     "q": "What can be concluded from the condensed formula CH₃CH=CHCH₃ alone?",
     "c": [
       "The structure must be (E)-but-2-ene",
@@ -261,10 +180,18 @@ const quizData = [
       "It represents but-2-ene, but its E/Z configuration is unspecified",
       "It cannot have E/Z stereoisomers"
     ],
-    "a": 2,
-    "e": "The condensed formula describes connectivity but does not state the relative positions of the groups. Both (E)- and (Z)-but-2-ene are possible."
+    a: 2,
+    "e": "The condensed formula describes connectivity but does not state the relative positions of the groups. Both (E)- and (Z)-but-2-ene are possible.",
+    "why": [
+      "The condensed formula describes connectivity but does not state the relative positions of the groups. Both (E)- and (Z)-but-2-ene are possible.",
+      "The condensed formula describes connectivity but does not state the relative positions of the groups. Both (E)- and (Z)-but-2-ene are possible.",
+      "The condensed formula describes connectivity but does not state the relative positions of the groups. Both (E)- and (Z)-but-2-ene are possible.",
+      "The condensed formula describes connectivity but does not state the relative positions of the groups. Both (E)- and (Z)-but-2-ene are possible."
+    ]
   },
   {
+    "id": "c5l3q09",
+    "topic": "Applying Cis–Trans and E–Z",
     "q": "What is the full name of the alkene drawn?<svg style=\"display:block;width:100%;max-width:440px;height:auto;margin:12px auto\" viewBox=\"0 0 500 260\" role=\"img\" aria-labelledby=\"alk5t alk5d\"><title id=\"alk5t\">semi-displayed structural formula</title><desc id=\"alk5d\">A central C double bond C. On the left: Br above and H below. On the right: CH₃ above and H below.</desc><g stroke=\"#136f63\" stroke-width=\"3\" fill=\"none\"><line x1=\"198\" y1=\"126\" x2=\"302\" y2=\"126\"/><line x1=\"198\" y1=\"134\" x2=\"302\" y2=\"134\"/></g><g fill=\"#174ea6\" font-size=\"21\" text-anchor=\"middle\"><text x=\"184\" y=\"138\">C</text><text x=\"316\" y=\"138\">C</text></g><line x1=\"169.6\" y1=\"117.6\" x2=\"134.4\" y2=\"87.4\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"120\" y=\"82\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">Br</text><line x1=\"169.6\" y1=\"142.4\" x2=\"134.4\" y2=\"172.6\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"120\" y=\"192\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">H</text><line x1=\"330.4\" y1=\"117.6\" x2=\"365.6\" y2=\"87.4\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"380\" y=\"82\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">CH₃</text><line x1=\"330.4\" y1=\"142.4\" x2=\"365.6\" y2=\"172.6\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"380\" y=\"192\" text-anchor=\"middle\" font-size=\"20\" fill=\"#174ea6\">H</text></svg>",
     "c": [
       "(E)-1-bromoprop-1-ene",
@@ -272,10 +199,18 @@ const quizData = [
       "(Z)-3-bromoprop-2-ene",
       "(E)-1-bromoprop-2-ene"
     ],
-    "a": 1,
-    "e": "The parent is prop-1-ene with bromo at C-1. Br outranks H on the left and CH₃ outranks H on the right; they are on the same side, giving Z."
+    a: 1,
+    "e": "The parent is prop-1-ene with bromo at C-1. Br outranks H on the left and CH₃ outranks H on the right; they are on the same side, giving Z.",
+    "why": [
+      "The parent is prop-1-ene with bromo at C-1. Br outranks H on the left and CH₃ outranks H on the right; they are on the same side, giving Z.",
+      "The parent is prop-1-ene with bromo at C-1. Br outranks H on the left and CH₃ outranks H on the right; they are on the same side, giving Z.",
+      "The parent is prop-1-ene with bromo at C-1. Br outranks H on the left and CH₃ outranks H on the right; they are on the same side, giving Z.",
+      "The parent is prop-1-ene with bromo at C-1. Br outranks H on the left and CH₃ outranks H on the right; they are on the same side, giving Z."
+    ]
   },
   {
+    "id": "c5l3q10",
+    "topic": "Applying Cis–Trans and E–Z",
     "q": "For the specific pair (E)-hex-3-ene and (Z)-hex-3-ene, which is generally more stable?",
     "c": [
       "(E)-hex-3-ene, because the ethyl groups are opposite and experience less crowding",
@@ -283,142 +218,188 @@ const quizData = [
       "Both must have identical stability because their formulas match",
       "(Z)-hex-3-ene, because every Z alkene is more stable than every E alkene"
     ],
-    "a": 0,
-    "e": "For this particular pair, E puts the ethyl groups opposite and usually reduces steric crowding. E/Z is based on CIP priority, so E is not a universal stability rule."
+    a: 0,
+    "e": "For this particular pair, E puts the ethyl groups opposite and usually reduces steric crowding. E/Z is based on CIP priority, so E is not a universal stability rule.",
+    "why": [
+      "For this particular pair, E puts the ethyl groups opposite and usually reduces steric crowding. E/Z is based on CIP priority, so E is not a universal stability rule.",
+      "For this particular pair, E puts the ethyl groups opposite and usually reduces steric crowding. E/Z is based on CIP priority, so E is not a universal stability rule.",
+      "For this particular pair, E puts the ethyl groups opposite and usually reduces steric crowding. E/Z is based on CIP priority, so E is not a universal stability rule.",
+      "For this particular pair, E puts the ethyl groups opposite and usually reduces steric crowding. E/Z is based on CIP priority, so E is not a universal stability rule."
+    ]
   }
 ];
 
-/* ============================
-       QUIZ LOGIC
-============================= */
-
-let current = 0, score = 0, selected = null, showingExplanation = false;
-const quizBox = document.getElementById("quizBox");
-const nextBtn = document.getElementById("nextBtn");
-const progressText = document.getElementById("progressText");
-const progressBar = document.getElementById("progressBar");
-
-function showQuestion() {
-  const q = quizData[current];
-  updateProgress();
-  quizBox.innerHTML = `
-    <div class='question'>${q.q}</div>
-    <div class='choices'></div>
-    <div class='explanation' id='explanationBox' role='status' aria-live='polite'></div>
-  `;
-  const choicesContainer = quizBox.querySelector(".choices");
-  q.c.forEach((choice, i) => {
-    const btn = document.createElement("button");
-    btn.className = "choice";
-    btn.innerHTML = choice;
-    btn.addEventListener("click", () => selectChoice(i));
-    choicesContainer.appendChild(btn);
-  });
-  nextBtn.style.display = "none";
-  selected = null;
-  showingExplanation = false;
-}
-
-function selectChoice(i) {
-  if (showingExplanation) return;
-  selected = i;
-  document.querySelectorAll(".choice").forEach((btn, idx) => {
-    btn.classList.toggle("selected", idx === i);
-    if (idx === quizData[current].a) btn.classList.add("correct");
-    if (idx === i && i !== quizData[current].a) btn.classList.add("incorrect");
-    btn.disabled = true;
-  });
-  const q = quizData[current];
-  const expBox = document.getElementById("explanationBox");
-  const correct = i === q.a;
-
-  if (correct) score++;
-
-  expBox.innerHTML = `<strong>${correct ? "✅ Correct!" : "❌ Incorrect."}</strong><br><strong>Correct answer:</strong> ${q.c[q.a]}<br>${q.e}`;
-  expBox.style.display = "block";
-  nextBtn.style.display = "inline-block";
-  showingExplanation = true;
-}
-
-nextBtn.addEventListener("click", () => {
-  current++;
-  if (current < quizData.length) showQuestion();
-  else showResult();
-});
-
-function updateProgress() {
-  const percent = (current / quizData.length) * 100;
-  progressBar.style.width = percent + "%";
-  progressText.textContent = `Question ${current + 1} of ${quizData.length}`;
-}
-
-function getStarRating(percent) {
-  if (percent === 100) return "⭐️⭐️⭐️";
-  else if (percent >= 90) return "⭐️⭐️☆";
-  else if (percent >= 80) return "⭐️☆☆";
-  else return "☆☆☆";
-}
-
+const PASS_PERCENT = 80;
+const letters = ['A','B','C','D'];
+let current = 0;
+let answers = Array(quizData.length).fill(null);
 let resultSent = false;
+let completed = false;
+const quizBox = document.getElementById('quizBox');
+const nextBtn = document.getElementById('nextBtn');
+const progressText = document.getElementById('progressText');
+const progressBar = document.getElementById('progressBar');
+const progressMeter = document.getElementById('progressMeter');
 
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function isEmbedded() { return window.parent !== window; }
+function updateProgress() {
+  const count = answers.filter(value => value !== null).length;
+  progressBar.style.width = (count / quizData.length * 100) + '%';
+  progressMeter.setAttribute('aria-valuenow', String(count));
+  progressMeter.setAttribute('aria-valuemax', String(quizData.length));
+  progressMeter.setAttribute('aria-valuetext', `${count} of ${quizData.length} questions answered`);
+  progressText.textContent = completed ? `Quiz completed · ${count} of ${quizData.length} answered` : `Question ${current + 1} of ${quizData.length} · ${count} answered`;
+}
+function renderEvidence(data) {
+  const wrap = element('div','table-wrap evidence');
+  wrap.tabIndex = 0; wrap.setAttribute('role','region'); wrap.setAttribute('aria-label',data.caption);
+  const table = element('table'); table.append(element('caption','',data.caption));
+  const head = element('thead'); const heading = element('tr');
+  data.headers.forEach(text => { const cell=element('th','',text); cell.scope='col'; heading.append(cell); });
+  head.append(heading); table.append(head);
+  const body=element('tbody');
+  data.rows.forEach(row => { const tr=element('tr'); row.forEach((text,i) => { const td=element(i===0?'th':'td','',text); if(i===0)td.scope='row'; tr.append(td); }); body.append(tr); });
+  table.append(body);wrap.append(table);return wrap;
+}
+function showQuestion(focus = false) {
+  const q = quizData[current];
+  quizBox.replaceChildren();
+  const heading = element('h2', 'question', q.q);
+  heading.innerHTML = q.q;
+  heading.id = 'questionTitle'; heading.tabIndex = -1;
+  const choices = element('div', 'choices');
+  choices.setAttribute('role','group'); choices.setAttribute('aria-labelledby','questionTitle');
+  q.c.forEach((text, i) => {
+    const button = element('button', 'choice'); button.type = 'button';
+    button.setAttribute('data-choice', String(i));
+    const body = element('span', 'choice-body');
+    body.append(element('span', 'choice-label', text), element('span','choice-status'));
+    button.append(body);
+    button.addEventListener('click', () => selectChoice(i));
+    choices.append(button);
+  });
+  const feedback = element('div','explanation');
+  feedback.id = 'explanationBox'; feedback.hidden = true; feedback.tabIndex = -1;
+  feedback.setAttribute('role','status'); feedback.setAttribute('aria-live','polite');
+  feedback.setAttribute('aria-atomic','true');
+  quizBox.append(heading);
+  if (q.evidence) quizBox.append(renderEvidence(q.evidence));
+  quizBox.append(choices, feedback);
+  nextBtn.hidden = true; nextBtn.disabled = true;
+  nextBtn.textContent = current === quizData.length - 1 ? 'View Results →' : 'Next Question →';
+  updateProgress();
+  if (focus) heading.focus();
+}
+function selectChoice(index) {
+  if (completed || answers[current] !== null || !Number.isInteger(index) || index < 0 || index > 3) return;
+  const q = quizData[current];
+  answers[current] = index;
+  const correct = index === q.a;
+  quizBox.querySelectorAll('.choice').forEach((button,i) => {
+    button.disabled = true;
+    const status = button.querySelector('.choice-status');
+    if (i === q.a) {
+      button.classList.add('correct');
+      status.textContent = correct ? '✓ Your answer — correct' : '✓ Correct answer';
+    } else if (i === index) {
+      button.classList.add('incorrect');
+      status.textContent = '✗ Your answer — incorrect';
+    }
+  });
+  const feedback = document.getElementById('explanationBox');
+  feedback.classList.toggle('incorrect-feedback', !correct);
+  feedback.append(element('h3','',correct ? 'Correct.' : 'Not quite.'));
+  if (!correct) feedback.append(element('p','',q.why[index]));
+  feedback.append(element('p','correct-answer',`Correct answer: ${letters[q.a]}. ${q.c[q.a]}`),element('p','',q.e));
+  feedback.hidden = false;
+  nextBtn.hidden = false; nextBtn.disabled = false;
+  updateProgress();
+  feedback.focus();
+}
+function nextQuestion() {
+  if (completed || answers[current] === null) return;
+  if (current === quizData.length - 1) showResult();
+  else { current += 1; showQuestion(true); }
+}
+function starCount(percent) { return percent === 100 ? 3 : percent >= 90 ? 2 : percent >= 80 ? 1 : 0; }
+function getScore() { return answers.reduce((total,value,index) => total + (value === quizData[index].a ? 1 : 0),0); }
+function sendResult(percent,passed) {
+  if (resultSent || !isEmbedded()) return;
+  resultSent = true;
+  // Preserve the LearnTrack quizResult message format.
+  window.parent.postMessage({type:'quizResult',score:percent,passed},'*');
+}
 function showResult() {
-  progressBar.style.width = "100%";
-  progressText.textContent = "Quiz Completed";
-
-  const percent = Math.round((score / quizData.length) * 100);
-  const passed = percent >= 80;
-
-  quizBox.innerHTML = `
-    <div class='stars'>${getStarRating(percent)}</div>
-    <div class='result'>You scored ${score}/${quizData.length} (${percent}%)</div>
-    <p id="saveStatus" style="color:#174ea6;font-weight:600;margin-top:10px;">Sending your result to LearnTrack...</p>
-    <div class='quiz-nav'>
-      <button class='quiz-btn' id='backBtn' disabled>⬅ Back</button>
-      <button class='quiz-btn' id='retryBtn' disabled>🔁 Retry</button>
-      <button class='quiz-btn primary' id='nextLessonBtn' disabled>➡ Next Lesson</button>
-    </div>
-  `;
-
-  nextBtn.style.display = "none";
-
-  if (!resultSent) {
-    resultSent = true;
-    window.parent.postMessage({ type: "quizResult", score: percent, passed }, "*");
-  }
-
-  setTimeout(() => {
-    const status = document.getElementById("saveStatus");
-    const backBtn = document.getElementById("backBtn");
-    const retryBtn = document.getElementById("retryBtn");
-    const nextLessonBtn = document.getElementById("nextLessonBtn");
-
-    if (status) status.textContent = passed
-      ? "Progress sent. You may proceed after it is saved."
-      : "Result sent. Retake the quiz to meet the 80% target.";
-
-    if (backBtn) backBtn.disabled = false;
-    if (retryBtn) retryBtn.disabled = false;
-    if (nextLessonBtn) nextLessonBtn.disabled = !passed;
-
-    if (retryBtn) retryBtn.addEventListener("click", retryQuiz);
-    if (backBtn) backBtn.addEventListener("click", () =>
-      window.parent.postMessage({ type: "quizBack" }, "*")
-    );
-    if (nextLessonBtn) nextLessonBtn.addEventListener("click", () => {
-      if (passed) window.parent.postMessage({ type: "quizNextLesson" }, "*");
-    });
-  }, 1200);
+  if (completed || answers.some(value => value === null)) return;
+  completed = true;
+  const score = getScore();
+  const percent = Math.round(score / quizData.length * 100);
+  const passed = percent >= PASS_PERCENT;
+  const stars = starCount(percent);
+  quizBox.replaceChildren(); nextBtn.hidden = true; nextBtn.disabled = true;
+  updateProgress();
+  const result = element('section','quiz-result-panel');
+  const starDisplay = element('div','stars','★'.repeat(stars)+'☆'.repeat(3-stars));
+  starDisplay.setAttribute('role','img');starDisplay.setAttribute('aria-label',`${stars} out of 3 stars`);
+  const title = element('h2','result',`You scored ${score}/${quizData.length} (${percent}%)`);
+  title.id = 'resultTitle'; title.tabIndex = -1; result.setAttribute('aria-labelledby','resultTitle');
+  const outcome = passed ? 'Passed — you met the 80% target.' : 'Not yet passed — review the explanations, then retry.';
+  const status = element('p','save-status');status.id = 'saveStatus';status.setAttribute('role','status');
+  status.textContent = isEmbedded()
+    ? 'Waiting for LearnTrack to verify and save your answers...'
+    : 'Preview mode: this attempt is not saved. Open the quiz inside LearnTrack to record progress and use lesson navigation.';
+  result.append(starDisplay,title,element('p','result-status',outcome),status);
+  const nav = element('nav','quiz-nav');nav.setAttribute('aria-label','Quiz result actions');
+  const back = element('button','quiz-btn','← Back to Lesson');back.type='button';back.id='backBtn';back.disabled=!isEmbedded();
+  const retry = element('button','quiz-btn','Retry Quiz');retry.type='button';retry.id='retryBtn';
+  const next = element('button','quiz-btn primary','Next Lesson →');next.type='button';next.id='nextLessonBtn';next.disabled=true;
+  back.addEventListener('click',()=>{if(isEmbedded())window.parent.postMessage({type:'quizBack'},'*');});
+  retry.addEventListener('click',retryQuiz);
+  next.addEventListener('click',()=>{if(passed && isEmbedded())window.parent.postMessage({type:'quizNextLesson'},'*');});
+  nav.append(back,retry,next);result.append(nav);quizBox.append(result);
+  renderTopicSummary();renderReview();
+  sendResult(percent,passed);title.focus();
 }
-
+function renderTopicSummary() {
+  const wrap = element('div','table-wrap');
+  const table = element('table');table.append(element('caption','','Your review priorities'));
+  const head=element('thead');const header=element('tr');
+  ['Area','Score','Next step'].forEach(text=>{const th=element('th','',text);th.scope='col';header.append(th);});head.append(header);table.append(head);
+  const body=element('tbody');
+  [...new Set(quizData.map(q=>q.topic))].forEach(topic=>{
+    const indices=quizData.map((q,i)=>q.topic===topic?i:-1).filter(i=>i>=0);
+    const correct=indices.filter(i=>answers[i]===quizData[i].a).length;
+    const row=element('tr');const name=element('th','',topic);name.scope='row';
+    row.append(name,element('td','',`${correct}/${indices.length}`),element('td','',correct===indices.length?'All correct this attempt':'Review the related explanations below'));
+    body.append(row);
+  });table.append(body);wrap.append(table);quizBox.append(wrap);
+}
+function renderReview() {
+  const section=element('section','review-section');
+  section.append(element('h3','','Review your answers'),element('p','small','Open any question to compare your answer with the explanation. Retry starts a new attempt with the same question and choice order.'));
+  quizData.forEach((q,index)=>{
+    const correct=answers[index]===q.a;
+    const details=element('details');
+    details.append(element('summary','',`Question ${index+1} · ${correct?'Correct':'Review needed'}`),element('p','review-question',q.q),element('p','review-choice',`Your answer: ${letters[answers[index]]}. ${q.c[answers[index]]}`),element('p','correct-answer',`Correct answer: ${letters[q.a]}. ${q.c[q.a]}`),element('p','review-answer',q.e));
+    details.querySelector('.review-question').innerHTML = q.q;
+    if (q.evidence) details.querySelector('.review-question').after(renderEvidence(q.evidence));
+    const all=element('details');all.append(element('summary','','Why each option fits or does not fit'));
+    q.c.forEach((text,i)=>all.append(element('p','review-choice',`${letters[i]}. ${text} — ${q.why[i]}`)));
+    details.append(all);section.append(details);
+  });quizBox.append(section);
+}
 function retryQuiz() {
-  resultSent = false;
-  current = 0;
-  score = 0;
-  showQuestion();
+  current=0;answers=Array(quizData.length).fill(null);completed=false;resultSent=false;
+  showQuestion(true);
 }
-
+nextBtn.addEventListener('click',nextQuestion);
 showQuestion();
-
 </script>
 </body>
 </html>
