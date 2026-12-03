@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chapter 7 – Lesson 1 Quiz: Aromatic Compounds and Naming</title>
+<title>Chapter 6 – Comprehensive Assessment: Alcohols</title>
 <style>
   :root{--green:#136f63;--blue:#174ea6;--red:#a82332;--ink:#24323d;--muted:#536575}
   *{box-sizing:border-box}body{font-family:"Segoe UI",Arial,sans-serif;background:linear-gradient(135deg,#e8f9f1,#f7faff);margin:0;padding:32px 20px;color:var(--ink);min-height:100vh;line-height:1.6;font-size:18px}
@@ -22,11 +22,11 @@
 </head>
 <body>
 <main class="quiz-container" aria-labelledby="quizTitle">
-  <div class="eyebrow">LearnTrack · Organic Chemistry · Chapter 7 · Lesson 1</div>
-  <h1 id="quizTitle">Aromatic Compounds and Naming — Quiz</h1>
-  <p class="instructions" id="instructions"><strong>10 questions · Pass: 8/10 (80%).</strong> Choose one answer. Your first choice is final for that question; read the feedback before continuing. Each question is worth one point.</p>
-  <p class="progress-text" id="progressText">Question 1 of 10 · 0 answered</p>
-  <div class="progress-wrapper" id="progressMeter" role="progressbar" aria-label="Questions answered" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><div class="progress-bar" id="progressBar"></div></div>
+  <div class="eyebrow">LearnTrack · Organic Chemistry · Chapter 6 · Comprehensive Assessment</div>
+  <h1 id="quizTitle">Alcohols — Comprehensive Assessment</h1>
+  <p class="instructions" id="instructions"><strong>25 questions · Pass: 20/25 (80%).</strong> Choose one answer. Your first choice is final for that question; read the feedback before continuing. Each question is worth one point.</p>
+  <p class="progress-text" id="progressText">Question 1 of 25 · 0 answered</p>
+  <div class="progress-wrapper" id="progressMeter" role="progressbar" aria-label="Questions answered" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0"><div class="progress-bar" id="progressBar"></div></div>
   <div id="quizBox"></div>
   <div class="next-row"><button type="button" id="nextBtn" class="next-btn" hidden disabled>Next Question →</button></div>
   <p class="footer-note">Stars: 100% = 3 · 90% = 2 · 80% = 1 · below 80% = 0</p>
@@ -34,197 +34,482 @@
 </main>
 <script>
 'use strict';
-// Fixed order: 10 original Chapter 7 Lesson 1 questions.
+// Fixed order: 25 original Chapter 6 Comprehensive Assessment questions.
 // Integration contract retained: quizResult {score, passed}, quizBack, quizNextLesson.
 const quizData = [
   {
-    "id": "c7lesson1q01",
-    "topic": "Aromatic Compounds and Naming",
-    "q": "What is the molecular formula of benzene?",
+    "id": "c6assessmentq01",
+    "topic": "Alcohols",
+    "q": "Which feature identifies a simple alcohol?",
     "c": [
-      "C₆H₆",
-      "C₆H₁₂",
-      "C₆H₁₄",
-      "C₆H₅OH"
+      "A hydroxyl group attached to a saturated carbon",
+      "A carbon–carbon double bond without an OH group",
+      "A hydroxyl group directly attached to an aromatic ring",
+      "A carbonyl group with no OH group"
     ],
     a: 0,
-    "e": "Benzene is a six-carbon aromatic hydrocarbon with the formula C₆H₆.",
+    "e": "A simple alcohol has an OH group attached to a saturated carbon. An OH directly attached to an aromatic ring is classified as a phenol.",
     "why": [
-      "Benzene is a six-carbon aromatic hydrocarbon with the formula C₆H₆.",
-      "Benzene is a six-carbon aromatic hydrocarbon with the formula C₆H₆.",
-      "Benzene is a six-carbon aromatic hydrocarbon with the formula C₆H₆.",
-      "Benzene is a six-carbon aromatic hydrocarbon with the formula C₆H₆."
+      "A simple alcohol has an OH group attached to a saturated carbon. An OH directly attached to an aromatic ring is classified as a phenol.",
+      "A simple alcohol has an OH group attached to a saturated carbon. An OH directly attached to an aromatic ring is classified as a phenol.",
+      "A simple alcohol has an OH group attached to a saturated carbon. An OH directly attached to an aromatic ring is classified as a phenol.",
+      "A simple alcohol has an OH group attached to a saturated carbon. An OH directly attached to an aromatic ring is classified as a phenol."
     ]
   },
   {
-    "id": "c7lesson1q02",
-    "topic": "Aromatic Compounds and Naming",
-    "q": "How are the carbon–carbon bonds in benzene best described?",
+    "id": "c6assessmentq02",
+    "topic": "Alcohols",
+    "q": "In the O–H bond of ethanol, which partial charges are expected?",
     "c": [
-      "Three permanently localized double bonds and three single bonds",
-      "Six equivalent bonds in a resonance hybrid",
-      "Six ordinary carbon–carbon single bonds",
-      "Three triple bonds"
-    ],
-    a: 1,
-    "e": "The π electrons are delocalized around the ring, so the six carbon–carbon bonds are equivalent. A Kekulé structure is a contributor, not the actual alternating-bond arrangement.",
-    "why": [
-      "The π electrons are delocalized around the ring, so the six carbon–carbon bonds are equivalent. A Kekulé structure is a contributor, not the actual alternating-bond arrangement.",
-      "The π electrons are delocalized around the ring, so the six carbon–carbon bonds are equivalent. A Kekulé structure is a contributor, not the actual alternating-bond arrangement.",
-      "The π electrons are delocalized around the ring, so the six carbon–carbon bonds are equivalent. A Kekulé structure is a contributor, not the actual alternating-bond arrangement.",
-      "The π electrons are delocalized around the ring, so the six carbon–carbon bonds are equivalent. A Kekulé structure is a contributor, not the actual alternating-bond arrangement."
-    ]
-  },
-  {
-    "id": "c7lesson1q03",
-    "topic": "Aromatic Compounds and Naming",
-    "q": "Which statement about aromatic compounds is correct?",
-    "c": [
-      "Every aromatic compound must contain a benzene ring",
-      "Some aromatic compounds contain heteroatoms in their rings",
-      "Aromatic compounds are identified only by their smell",
-      "All cyclic compounds are aromatic"
-    ],
-    a: 1,
-    "e": "Some aromatic rings contain atoms other than carbon, such as nitrogen. A benzene ring is not required in every aromatic compound.",
-    "why": [
-      "Some aromatic rings contain atoms other than carbon, such as nitrogen. A benzene ring is not required in every aromatic compound.",
-      "Some aromatic rings contain atoms other than carbon, such as nitrogen. A benzene ring is not required in every aromatic compound.",
-      "Some aromatic rings contain atoms other than carbon, such as nitrogen. A benzene ring is not required in every aromatic compound.",
-      "Some aromatic rings contain atoms other than carbon, such as nitrogen. A benzene ring is not required in every aromatic compound."
-    ]
-  },
-  {
-    "id": "c7lesson1q04",
-    "topic": "Aromatic Compounds and Naming",
-    "q": "Which formula represents a phenyl group attached through a ring carbon?",
-    "c": [
-      "C₆H₅–",
-      "C₆H₅CH₂–",
-      "CH₃CH₂–",
-      "CH₃–"
+      "Oxygen δ−; the O–H hydrogen δ+",
+      "Oxygen δ+; the O–H hydrogen δ−",
+      "Both atoms have full ionic charges",
+      "Both atoms must have identical electron density"
     ],
     a: 0,
-    "e": "Phenyl is C₆H₅–. It is a benzene-derived substituent attached directly through a ring carbon.",
+    "e": "Oxygen attracts shared electrons more strongly than hydrogen, giving oxygen partial negative and the O–H hydrogen partial positive character.",
     "why": [
-      "Phenyl is C₆H₅–. It is a benzene-derived substituent attached directly through a ring carbon.",
-      "Phenyl is C₆H₅–. It is a benzene-derived substituent attached directly through a ring carbon.",
-      "Phenyl is C₆H₅–. It is a benzene-derived substituent attached directly through a ring carbon.",
-      "Phenyl is C₆H₅–. It is a benzene-derived substituent attached directly through a ring carbon."
+      "Oxygen attracts shared electrons more strongly than hydrogen, giving oxygen partial negative and the O–H hydrogen partial positive character.",
+      "Oxygen attracts shared electrons more strongly than hydrogen, giving oxygen partial negative and the O–H hydrogen partial positive character.",
+      "Oxygen attracts shared electrons more strongly than hydrogen, giving oxygen partial negative and the O–H hydrogen partial positive character.",
+      "Oxygen attracts shared electrons more strongly than hydrogen, giving oxygen partial negative and the O–H hydrogen partial positive character."
     ]
   },
   {
-    "id": "c7lesson1q05",
-    "topic": "Aromatic Compounds and Naming",
-    "q": "Which condensed formula represents benzyl chloride?",
+    "id": "c6assessmentq03",
+    "topic": "Alcohols",
+    "q": "How is ethanol, CH₃CH₂OH, classified?",
     "c": [
-      "C₆H₅Cl",
-      "C₆H₅CH₂Cl",
-      "C₆H₅CH₃",
-      "C₆H₆"
-    ],
-    a: 1,
-    "e": "In benzyl chloride, C₆H₅CH₂Cl, chlorine is attached to CH₂; in chlorobenzene, C₆H₅Cl, chlorine is attached directly to the ring.",
-    "why": [
-      "In benzyl chloride, C₆H₅CH₂Cl, chlorine is attached to CH₂; in chlorobenzene, C₆H₅Cl, chlorine is attached directly to the ring.",
-      "In benzyl chloride, C₆H₅CH₂Cl, chlorine is attached to CH₂; in chlorobenzene, C₆H₅Cl, chlorine is attached directly to the ring.",
-      "In benzyl chloride, C₆H₅CH₂Cl, chlorine is attached to CH₂; in chlorobenzene, C₆H₅Cl, chlorine is attached directly to the ring.",
-      "In benzyl chloride, C₆H₅CH₂Cl, chlorine is attached to CH₂; in chlorobenzene, C₆H₅Cl, chlorine is attached directly to the ring."
-    ]
-  },
-  {
-    "id": "c7lesson1q06",
-    "topic": "Aromatic Compounds and Naming",
-    "q": "Name the compound shown in this structural formula.<div style=\"margin:12px auto;max-width:330px\"><svg viewBox=\"0 0 360 270\" role=\"img\" aria-labelledby=\"s3t s3d\"><title id=\"s3t\">Structural Kekulé formula</title><desc id=\"s3d\">A six-carbon ring with methyl at a ring vertex.</desc><line x1=\"194.7\" y1=\"71.5\" x2=\"227.6\" y2=\"90.5\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"193.0\" y1=\"78.6\" x2=\"222.4\" y2=\"95.6\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"242.4\" y1=\"116.0\" x2=\"242.4\" y2=\"154.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"227.6\" y1=\"179.5\" x2=\"194.7\" y2=\"198.5\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"222.4\" y1=\"174.4\" x2=\"193.0\" y2=\"191.4\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"165.3\" y1=\"198.5\" x2=\"132.4\" y2=\"179.5\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"117.6\" y1=\"154.0\" x2=\"117.6\" y2=\"116.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"124.6\" y1=\"152.0\" x2=\"124.6\" y2=\"118.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"132.4\" y1=\"90.5\" x2=\"165.3\" y2=\"71.5\" stroke=\"#136f63\" stroke-width=\"2.7\"/><text x=\"180.0\" y=\"69.0\" text-anchor=\"middle\" font-size=\"17\" fill=\"#174ea6\" font-weight=\"600\">C</text><text x=\"242.4\" y=\"105.0\" text-anchor=\"middle\" font-size=\"17\" fill=\"#174ea6\" font-weight=\"600\">CH</text><text x=\"242.4\" y=\"177.0\" text-anchor=\"middle\" font-size=\"17\" fill=\"#174ea6\" font-weight=\"600\">CH</text><text x=\"180.0\" y=\"213.0\" text-anchor=\"middle\" font-size=\"17\" fill=\"#174ea6\" font-weight=\"600\">CH</text><text x=\"117.6\" y=\"177.0\" text-anchor=\"middle\" font-size=\"17\" fill=\"#174ea6\" font-weight=\"600\">CH</text><text x=\"117.6\" y=\"105.0\" text-anchor=\"middle\" font-size=\"17\" fill=\"#174ea6\" font-weight=\"600\">CH</text><line x1=\"180.0\" y1=\"46.0\" x2=\"180.0\" y2=\"35.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><text x=\"180.0\" y=\"26.0\" text-anchor=\"middle\" font-size=\"17\" fill=\"#174ea6\" font-weight=\"600\">CH₃</text></svg></div>",
-    "c": [
-      "Ethylbenzene",
-      "Methylbenzene",
-      "Chlorobenzene",
-      "Benzene"
-    ],
-    a: 1,
-    "e": "The ring bears one methyl group (–CH₃), so the name is methylbenzene, also called toluene.",
-    "why": [
-      "The ring bears one methyl group (–CH₃), so the name is methylbenzene, also called toluene.",
-      "The ring bears one methyl group (–CH₃), so the name is methylbenzene, also called toluene.",
-      "The ring bears one methyl group (–CH₃), so the name is methylbenzene, also called toluene.",
-      "The ring bears one methyl group (–CH₃), so the name is methylbenzene, also called toluene."
-    ]
-  },
-  {
-    "id": "c7lesson1q07",
-    "topic": "Aromatic Compounds and Naming",
-    "q": "Name the compound shown in this skeletal formula.<div style=\"margin:12px auto;max-width:330px\"><svg viewBox=\"0 0 360 270\" role=\"img\" aria-labelledby=\"s6t s6d\"><title id=\"s6t\">Skeletal aromatic formula</title><desc id=\"s6d\">A six-carbon ring with chloro at a ring vertex.</desc><line x1=\"180.0\" y1=\"63.0\" x2=\"242.4\" y2=\"99.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"242.4\" y1=\"99.0\" x2=\"242.4\" y2=\"171.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"242.4\" y1=\"171.0\" x2=\"180.0\" y2=\"207.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"180.0\" y1=\"207.0\" x2=\"117.6\" y2=\"171.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"117.6\" y1=\"171.0\" x2=\"117.6\" y2=\"99.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"117.6\" y1=\"99.0\" x2=\"180.0\" y2=\"63.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><circle cx=\"180\" cy=\"135\" r=\"42\" fill=\"none\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"180.0\" y1=\"63.0\" x2=\"180.0\" y2=\"35.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><text x=\"180.0\" y=\"26.0\" text-anchor=\"middle\" font-size=\"17\" fill=\"#174ea6\" font-weight=\"600\">Cl</text></svg></div>",
-    "c": [
-      "Benzyl chloride",
-      "Chlorocyclohexane",
-      "Chlorobenzene",
-      "Methylbenzene"
+      "Secondary",
+      "Tertiary",
+      "Primary",
+      "Quaternary"
     ],
     a: 2,
-    "e": "Cl is attached directly to the aromatic ring, giving chlorobenzene. Benzyl chloride has a CH₂ group between the ring and Cl.",
+    "e": "The OH-bearing carbon in ethanol is directly attached to one other carbon, so ethanol is a primary alcohol.",
     "why": [
-      "Cl is attached directly to the aromatic ring, giving chlorobenzene. Benzyl chloride has a CH₂ group between the ring and Cl.",
-      "Cl is attached directly to the aromatic ring, giving chlorobenzene. Benzyl chloride has a CH₂ group between the ring and Cl.",
-      "Cl is attached directly to the aromatic ring, giving chlorobenzene. Benzyl chloride has a CH₂ group between the ring and Cl.",
-      "Cl is attached directly to the aromatic ring, giving chlorobenzene. Benzyl chloride has a CH₂ group between the ring and Cl."
+      "The OH-bearing carbon in ethanol is directly attached to one other carbon, so ethanol is a primary alcohol.",
+      "The OH-bearing carbon in ethanol is directly attached to one other carbon, so ethanol is a primary alcohol.",
+      "The OH-bearing carbon in ethanol is directly attached to one other carbon, so ethanol is a primary alcohol.",
+      "The OH-bearing carbon in ethanol is directly attached to one other carbon, so ethanol is a primary alcohol."
     ]
   },
   {
-    "id": "c7lesson1q08",
-    "topic": "Aromatic Compounds and Naming",
-    "q": "What is the condensed formula of ethylbenzene?",
+    "id": "c6assessmentq04",
+    "topic": "Alcohols",
+    "q": "What does the dotted line between ethanol and water represent?<svg style=\"display:block;width:100%;max-width:600px;height:auto;margin:12px auto\" viewBox=\"0 0 650 210\" role=\"img\" aria-labelledby=\"hbtitle hbdesc\"><title id=\"hbtitle\">Ethanol and water diagram</title><desc id=\"hbdesc\">A dotted line joins the hydrogen of an ethanol OH group and the oxygen of a water molecule; solid lines show covalent bonds.</desc><g stroke=\"#136f63\" stroke-width=\"3\" fill=\"none\"><line x1=\"190\" y1=\"94\" x2=\"225\" y2=\"94\"/><line x1=\"257\" y1=\"94\" x2=\"290\" y2=\"94\"/><line x1=\"407\" y1=\"86\" x2=\"438\" y2=\"57\"/><line x1=\"407\" y1=\"102\" x2=\"438\" y2=\"132\"/></g><line x1=\"324\" y1=\"94\" x2=\"373\" y2=\"94\" stroke=\"#b36a00\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><g font-family=\"Segoe UI,Arial\" font-size=\"25\" fill=\"#174ea6\" text-anchor=\"middle\"><text x=\"114\" y=\"102\">CH₃CH₂</text><text x=\"241\" y=\"102\">O</text><text x=\"308\" y=\"102\">H</text><text x=\"390\" y=\"102\">O</text><text x=\"452\" y=\"57\">H</text><text x=\"452\" y=\"149\">H</text></g></svg>",
     "c": [
-      "C₆H₅CH₂CH₃",
-      "C₆H₅CH₃",
-      "C₆H₅CH₂Cl",
-      "C₆H₅OH"
-    ],
-    a: 0,
-    "e": "Ethylbenzene has an ethyl group, –CH₂CH₃, attached directly to benzene: C₆H₅CH₂CH₃.",
-    "why": [
-      "Ethylbenzene has an ethyl group, –CH₂CH₃, attached directly to benzene: C₆H₅CH₂CH₃.",
-      "Ethylbenzene has an ethyl group, –CH₂CH₃, attached directly to benzene: C₆H₅CH₂CH₃.",
-      "Ethylbenzene has an ethyl group, –CH₂CH₃, attached directly to benzene: C₆H₅CH₂CH₃.",
-      "Ethylbenzene has an ethyl group, –CH₂CH₃, attached directly to benzene: C₆H₅CH₂CH₃."
-    ]
-  },
-  {
-    "id": "c7lesson1q09",
-    "topic": "Aromatic Compounds and Naming",
-    "q": "Name the compound shown in this skeletal formula.<div style=\"margin:12px auto;max-width:330px\"><svg viewBox=\"0 0 360 270\" role=\"img\" aria-labelledby=\"s8t s8d\"><title id=\"s8t\">Skeletal aromatic formula</title><desc id=\"s8d\">A six-carbon ring with bromo at a ring vertex, methyl at a ring vertex.</desc><line x1=\"180.0\" y1=\"63.0\" x2=\"242.4\" y2=\"99.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"242.4\" y1=\"99.0\" x2=\"242.4\" y2=\"171.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"242.4\" y1=\"171.0\" x2=\"180.0\" y2=\"207.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"180.0\" y1=\"207.0\" x2=\"117.6\" y2=\"171.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"117.6\" y1=\"171.0\" x2=\"117.6\" y2=\"99.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"117.6\" y1=\"99.0\" x2=\"180.0\" y2=\"63.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><circle cx=\"180\" cy=\"135\" r=\"42\" fill=\"none\" stroke=\"#136f63\" stroke-width=\"2.7\"/><line x1=\"180.0\" y1=\"63.0\" x2=\"180.0\" y2=\"35.0\" stroke=\"#136f63\" stroke-width=\"2.7\"/><text x=\"180.0\" y=\"26.0\" text-anchor=\"middle\" font-size=\"17\" fill=\"#174ea6\" font-weight=\"600\">Br</text><line x1=\"242.4\" y1=\"171.0\" x2=\"279.6\" y2=\"192.5\" stroke=\"#136f63\" stroke-width=\"2.7\"/></svg></div>",
-    "c": [
-      "1-bromo-2-methylbenzene",
-      "1-bromo-3-methylbenzene",
-      "1-bromo-4-methylbenzene",
-      "1-bromo-3-ethylbenzene"
+      "A covalent O–H bond within ethanol",
+      "A hydrogen bond between molecules",
+      "An ionic bond between oxygen atoms",
+      "A covalent carbon–carbon bond"
     ],
     a: 1,
-    "e": "The bromo and methyl groups have a 1,3 relationship. With the same locant set in either direction, bromo receives carbon 1 because it comes first alphabetically.",
+    "e": "The dotted line represents an intermolecular hydrogen bond between the ethanol O–H hydrogen and the water oxygen. Solid lines show covalent bonds.",
     "why": [
-      "The bromo and methyl groups have a 1,3 relationship. With the same locant set in either direction, bromo receives carbon 1 because it comes first alphabetically.",
-      "The bromo and methyl groups have a 1,3 relationship. With the same locant set in either direction, bromo receives carbon 1 because it comes first alphabetically.",
-      "The bromo and methyl groups have a 1,3 relationship. With the same locant set in either direction, bromo receives carbon 1 because it comes first alphabetically.",
-      "The bromo and methyl groups have a 1,3 relationship. With the same locant set in either direction, bromo receives carbon 1 because it comes first alphabetically."
+      "The dotted line represents an intermolecular hydrogen bond between the ethanol O–H hydrogen and the water oxygen. Solid lines show covalent bonds.",
+      "The dotted line represents an intermolecular hydrogen bond between the ethanol O–H hydrogen and the water oxygen. Solid lines show covalent bonds.",
+      "The dotted line represents an intermolecular hydrogen bond between the ethanol O–H hydrogen and the water oxygen. Solid lines show covalent bonds.",
+      "The dotted line represents an intermolecular hydrogen bond between the ethanol O–H hydrogen and the water oxygen. Solid lines show covalent bonds."
     ]
   },
   {
-    "id": "c7lesson1q10",
-    "topic": "Aromatic Compounds and Naming",
-    "q": "What does para describe for two substituents on a benzene ring?",
+    "id": "c6assessmentq05",
+    "topic": "Alcohols",
+    "q": "Classify the alcohol shown.<svg style=\"display:block;width:100%;max-width:400px;height:auto;margin:12px auto\" viewBox=\"0 0 370 245\" role=\"img\" aria-labelledby=\"title3 desc3\"><title id=\"title3\">Structural formula</title><desc id=\"desc3\">Three carbon atoms in a chain; the middle carbon is bonded to OH.</desc><line x1=\"82.4\" y1=\"135.2\" x2=\"127.6\" y2=\"109.8\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"162.4\" y1=\"109.8\" x2=\"207.6\" y2=\"135.2\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"145.0\" y1=\"80.0\" x2=\"145.0\" y2=\"55.0\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"145\" y=\"41\" text-anchor=\"middle\" font-size=\"18\" fill=\"#ac3440\" font-weight=\"700\">OH</text><text x=\"65\" y=\"151\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH₃</text><text x=\"145\" y=\"106\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH</text><text x=\"225\" y=\"151\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH₃</text></svg>",
     "c": [
-      "Adjacent positions (1,2)",
-      "Positions separated by one carbon (1,3)",
-      "Opposite positions (1,4)",
-      "Two substituents attached to the same carbon"
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "It contains no OH group"
+    ],
+    a: 1,
+    "e": "The carbon bonded to OH has two carbon neighbours, making this a secondary alcohol.",
+    "why": [
+      "The carbon bonded to OH has two carbon neighbours, making this a secondary alcohol.",
+      "The carbon bonded to OH has two carbon neighbours, making this a secondary alcohol.",
+      "The carbon bonded to OH has two carbon neighbours, making this a secondary alcohol.",
+      "The carbon bonded to OH has two carbon neighbours, making this a secondary alcohol."
+    ]
+  },
+  {
+    "id": "c6assessmentq06",
+    "topic": "Alcohols",
+    "q": "Ethanol and dimethyl ether both have formula C₂H₆O. Why does ethanol have the higher normal boiling point?",
+    "c": [
+      "Ethanol has an O–H group and can donate hydrogen bonds to other ethanol molecules",
+      "Dimethyl ether has no oxygen atom",
+      "Ethanol is ionic while dimethyl ether is covalent",
+      "Dimethyl ether has no intermolecular forces"
+    ],
+    a: 0,
+    "e": "Ethanol molecules can donate hydrogen bonds to one another. Pure dimethyl ether has no O–H bond to donate such bonds, although it has other intermolecular attractions.",
+    "why": [
+      "Ethanol molecules can donate hydrogen bonds to one another. Pure dimethyl ether has no O–H bond to donate such bonds, although it has other intermolecular attractions.",
+      "Ethanol molecules can donate hydrogen bonds to one another. Pure dimethyl ether has no O–H bond to donate such bonds, although it has other intermolecular attractions.",
+      "Ethanol molecules can donate hydrogen bonds to one another. Pure dimethyl ether has no O–H bond to donate such bonds, although it has other intermolecular attractions.",
+      "Ethanol molecules can donate hydrogen bonds to one another. Pure dimethyl ether has no O–H bond to donate such bonds, although it has other intermolecular attractions."
+    ]
+  },
+  {
+    "id": "c6assessmentq07",
+    "topic": "Alcohols",
+    "q": "How is the alcohol in this skeletal formula classified?<svg style=\"display:block;width:100%;max-width:400px;height:auto;margin:12px auto\" viewBox=\"0 0 370 245\" role=\"img\" aria-labelledby=\"title16 desc16\"><title id=\"title16\">Skeletal formula</title><desc id=\"desc16\">A central carbon is bonded to OH and three methyl groups.</desc><line x1=\"65.0\" y1=\"145.0\" x2=\"145.0\" y2=\"100.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"145.0\" y1=\"100.0\" x2=\"225.0\" y2=\"145.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"145.0\" y1=\"100.0\" x2=\"145.0\" y2=\"35.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"145.0\" y1=\"100.0\" x2=\"193.6\" y2=\"66.4\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"210\" y=\"61\" text-anchor=\"middle\" font-size=\"18\" fill=\"#ac3440\" font-weight=\"700\">OH</text></svg>",
+    "c": [
+      "Secondary",
+      "Primary",
+      "Tertiary",
+      "It has no OH group"
     ],
     a: 2,
-    "e": "Para (p-) describes the 1,4 relationship. Ortho is 1,2 and meta is 1,3.",
+    "e": "The carbon bearing OH is directly bonded to three other carbon atoms, so this is a tertiary alcohol.",
     "why": [
-      "Para (p-) describes the 1,4 relationship. Ortho is 1,2 and meta is 1,3.",
-      "Para (p-) describes the 1,4 relationship. Ortho is 1,2 and meta is 1,3.",
-      "Para (p-) describes the 1,4 relationship. Ortho is 1,2 and meta is 1,3.",
-      "Para (p-) describes the 1,4 relationship. Ortho is 1,2 and meta is 1,3."
+      "The carbon bearing OH is directly bonded to three other carbon atoms, so this is a tertiary alcohol.",
+      "The carbon bearing OH is directly bonded to three other carbon atoms, so this is a tertiary alcohol.",
+      "The carbon bearing OH is directly bonded to three other carbon atoms, so this is a tertiary alcohol.",
+      "The carbon bearing OH is directly bonded to three other carbon atoms, so this is a tertiary alcohol."
+    ]
+  },
+  {
+    "id": "c6assessmentq08",
+    "topic": "Alcohols",
+    "q": "What happens to covalent bonds within ethanol molecules during ordinary boiling?",
+    "c": [
+      "All O–H bonds break",
+      "The C–C bond breaks",
+      "The molecules remain intact while intermolecular attractions are overcome",
+      "Ethanol forms ions in the vapor"
+    ],
+    a: 2,
+    "e": "Boiling separates molecules into a gas by overcoming intermolecular attractions; ordinary covalent bonds within each ethanol molecule remain intact.",
+    "why": [
+      "Boiling separates molecules into a gas by overcoming intermolecular attractions; ordinary covalent bonds within each ethanol molecule remain intact.",
+      "Boiling separates molecules into a gas by overcoming intermolecular attractions; ordinary covalent bonds within each ethanol molecule remain intact.",
+      "Boiling separates molecules into a gas by overcoming intermolecular attractions; ordinary covalent bonds within each ethanol molecule remain intact.",
+      "Boiling separates molecules into a gas by overcoming intermolecular attractions; ordinary covalent bonds within each ethanol molecule remain intact."
+    ]
+  },
+  {
+    "id": "c6assessmentq09",
+    "topic": "Alcohols",
+    "q": "What is the correct name of the alcohol shown?<svg style=\"display:block;width:100%;max-width:400px;height:auto;margin:12px auto\" viewBox=\"0 0 370 245\" role=\"img\" aria-labelledby=\"title6 desc6\"><title id=\"title6\">Skeletal formula</title><desc id=\"desc6\">A three-carbon path with a methyl branch at the middle carbon and OH on an end carbon.</desc><line x1=\"50.0\" y1=\"145.0\" x2=\"120.0\" y2=\"100.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"120.0\" y1=\"100.0\" x2=\"190.0\" y2=\"145.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"120.0\" y1=\"100.0\" x2=\"120.0\" y2=\"35.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"190.0\" y1=\"145.0\" x2=\"243.2\" y2=\"110.8\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"260\" y=\"106\" text-anchor=\"middle\" font-size=\"18\" fill=\"#ac3440\" font-weight=\"700\">OH</text></svg>",
+    "c": [
+      "2-methylpropan-2-ol",
+      "butan-1-ol",
+      "3-methylpropan-1-ol",
+      "2-methylpropan-1-ol"
+    ],
+    a: 3,
+    "e": "The longest chain containing the OH-bearing carbon has three carbons. Number from the OH end: OH at 1 and methyl at 2.",
+    "why": [
+      "The longest chain containing the OH-bearing carbon has three carbons. Number from the OH end: OH at 1 and methyl at 2.",
+      "The longest chain containing the OH-bearing carbon has three carbons. Number from the OH end: OH at 1 and methyl at 2.",
+      "The longest chain containing the OH-bearing carbon has three carbons. Number from the OH end: OH at 1 and methyl at 2.",
+      "The longest chain containing the OH-bearing carbon has three carbons. Number from the OH end: OH at 1 and methyl at 2."
+    ]
+  },
+  {
+    "id": "c6assessmentq10",
+    "topic": "Alcohols",
+    "q": "At the same temperature, which is more soluble in water: ethanol or pentan-1-ol?",
+    "c": [
+      "Pentan-1-ol",
+      "Ethanol",
+      "They are necessarily equally miscible",
+      "Neither can interact with water"
+    ],
+    a: 1,
+    "e": "Both have an OH group, but pentan-1-ol has a larger hydrocarbon portion. Ethanol is miscible with water, whereas pentan-1-ol is less soluble.",
+    "why": [
+      "Both have an OH group, but pentan-1-ol has a larger hydrocarbon portion. Ethanol is miscible with water, whereas pentan-1-ol is less soluble.",
+      "Both have an OH group, but pentan-1-ol has a larger hydrocarbon portion. Ethanol is miscible with water, whereas pentan-1-ol is less soluble.",
+      "Both have an OH group, but pentan-1-ol has a larger hydrocarbon portion. Ethanol is miscible with water, whereas pentan-1-ol is less soluble.",
+      "Both have an OH group, but pentan-1-ol has a larger hydrocarbon portion. Ethanol is miscible with water, whereas pentan-1-ol is less soluble."
+    ]
+  },
+  {
+    "id": "c6assessmentq11",
+    "topic": "Alcohols",
+    "q": "Name this skeletal structure; stereochemistry is unspecified.<svg style=\"display:block;width:100%;max-width:400px;height:auto;margin:12px auto\" viewBox=\"0 0 370 245\" role=\"img\" aria-labelledby=\"title8 desc8\"><title id=\"title8\">Skeletal formula</title><desc id=\"desc8\">An OH-bearing carbon chain reaches a junction; its upper path has two carbon atoms and its lower path has one.</desc><line x1=\"25.0\" y1=\"145.0\" x2=\"85.0\" y2=\"110.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"85.0\" y1=\"110.0\" x2=\"145.0\" y2=\"145.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"145.0\" y1=\"145.0\" x2=\"205.0\" y2=\"110.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"205.0\" y1=\"110.0\" x2=\"260.0\" y2=\"55.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"260.0\" y1=\"55.0\" x2=\"320.0\" y2=\"55.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"205.0\" y1=\"110.0\" x2=\"260.0\" y2=\"165.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"85.0\" y1=\"110.0\" x2=\"85.0\" y2=\"65.0\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"85\" y=\"51\" text-anchor=\"middle\" font-size=\"18\" fill=\"#ac3440\" font-weight=\"700\">OH</text></svg>",
+    "c": [
+      "4-methylhexan-2-ol",
+      "3-methylhexan-5-ol",
+      "4-ethylpentan-2-ol",
+      "4-methylhexan-5-ol"
+    ],
+    a: 0,
+    "e": "The six-carbon parent follows the longer path through the junction and contains OH. Number from the nearer end: OH at 2 and methyl at 4.",
+    "why": [
+      "The six-carbon parent follows the longer path through the junction and contains OH. Number from the nearer end: OH at 2 and methyl at 4.",
+      "The six-carbon parent follows the longer path through the junction and contains OH. Number from the nearer end: OH at 2 and methyl at 4.",
+      "The six-carbon parent follows the longer path through the junction and contains OH. Number from the nearer end: OH at 2 and methyl at 4.",
+      "The six-carbon parent follows the longer path through the junction and contains OH. Number from the nearer end: OH at 2 and methyl at 4."
+    ]
+  },
+  {
+    "id": "c6assessmentq12",
+    "topic": "Alcohols",
+    "q": "For similar straight-chain alcohols with one OH group, what generally happens to water solubility as carbon-chain length increases?",
+    "c": [
+      "It generally decreases",
+      "It always increases",
+      "It becomes exactly zero",
+      "It is fixed by the OH group alone"
+    ],
+    a: 0,
+    "e": "As the hydrocarbon portion grows, the balance of interactions changes and water solubility generally decreases. Temperature and molecular structure also matter.",
+    "why": [
+      "As the hydrocarbon portion grows, the balance of interactions changes and water solubility generally decreases. Temperature and molecular structure also matter.",
+      "As the hydrocarbon portion grows, the balance of interactions changes and water solubility generally decreases. Temperature and molecular structure also matter.",
+      "As the hydrocarbon portion grows, the balance of interactions changes and water solubility generally decreases. Temperature and molecular structure also matter.",
+      "As the hydrocarbon portion grows, the balance of interactions changes and water solubility generally decreases. Temperature and molecular structure also matter."
+    ]
+  },
+  {
+    "id": "c6assessmentq13",
+    "topic": "Alcohols",
+    "q": "What is the correct name of the structural formula shown?<svg style=\"display:block;width:100%;max-width:400px;height:auto;margin:12px auto\" viewBox=\"0 0 370 245\" role=\"img\" aria-labelledby=\"title9 desc9\"><title id=\"title9\">Structural formula</title><desc id=\"desc9\">A six-carbon path has OH at its third carbon and a two-carbon branch at its fourth carbon.</desc><line x1=\"46.9\" y1=\"134.3\" x2=\"68.1\" y2=\"120.7\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"101.9\" y1=\"120.7\" x2=\"123.1\" y2=\"134.3\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"156.9\" y1=\"134.3\" x2=\"178.1\" y2=\"120.7\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"211.9\" y1=\"120.7\" x2=\"233.1\" y2=\"134.3\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"266.9\" y1=\"134.3\" x2=\"288.1\" y2=\"120.7\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"195.0\" y1=\"90.0\" x2=\"195.0\" y2=\"65.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"215.0\" y1=\"45.0\" x2=\"230.0\" y2=\"45.0\" stroke=\"#136f63\" stroke-width=\"3\"/><line x1=\"140.0\" y1=\"165.0\" x2=\"140.0\" y2=\"190.0\" stroke=\"#136f63\" stroke-width=\"3\"/><text x=\"140\" y=\"216\" text-anchor=\"middle\" font-size=\"18\" fill=\"#ac3440\" font-weight=\"700\">OH</text><text x=\"30\" y=\"151\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH₃</text><text x=\"85\" y=\"116\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH₂</text><text x=\"140\" y=\"151\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH</text><text x=\"195\" y=\"116\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH</text><text x=\"250\" y=\"151\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH₂</text><text x=\"305\" y=\"116\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH₃</text><text x=\"195\" y=\"51\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH₂</text><text x=\"250\" y=\"51\" text-anchor=\"middle\" font-size=\"18\" fill=\"#174ea6\" font-weight=\"600\">CH₃</text></svg>",
+    "c": [
+      "3-ethylhexan-4-ol",
+      "4-methylheptan-3-ol",
+      "4-ethylhexan-3-ol",
+      "4-ethylpentan-3-ol"
+    ],
+    a: 2,
+    "e": "The longest chain containing the OH-bearing carbon has six carbons. Number toward OH: OH at C-3 and ethyl at C-4.",
+    "why": [
+      "The longest chain containing the OH-bearing carbon has six carbons. Number toward OH: OH at C-3 and ethyl at C-4.",
+      "The longest chain containing the OH-bearing carbon has six carbons. Number toward OH: OH at C-3 and ethyl at C-4.",
+      "The longest chain containing the OH-bearing carbon has six carbons. Number toward OH: OH at C-3 and ethyl at C-4.",
+      "The longest chain containing the OH-bearing carbon has six carbons. Number toward OH: OH at C-3 and ethyl at C-4."
+    ]
+  },
+  {
+    "id": "c6assessmentq14",
+    "topic": "Alcohols",
+    "q": "What does it mean when ethanol and water are described as miscible?",
+    "c": [
+      "Ethanol can dissolve only at one fixed ratio",
+      "The liquids mix in all proportions",
+      "The liquids form a new covalent compound",
+      "Both liquids must have the same boiling point"
+    ],
+    a: 1,
+    "e": "Miscible liquids mix in all proportions. A substance can be soluble to a limited extent without being miscible.",
+    "why": [
+      "Miscible liquids mix in all proportions. A substance can be soluble to a limited extent without being miscible.",
+      "Miscible liquids mix in all proportions. A substance can be soluble to a limited extent without being miscible.",
+      "Miscible liquids mix in all proportions. A substance can be soluble to a limited extent without being miscible.",
+      "Miscible liquids mix in all proportions. A substance can be soluble to a limited extent without being miscible."
+    ]
+  },
+  {
+    "id": "c6assessmentq15",
+    "topic": "Alcohols",
+    "q": "What is the IUPAC name of CH₃CH₂CH(OH)CH₂CH₃?",
+    "c": [
+      "pentan-1-ol",
+      "pentan-3-ol",
+      "butan-2-ol",
+      "pentan-2-ol"
+    ],
+    a: 1,
+    "e": "The continuous parent chain has five carbons and the OH group is attached to carbon 3: pentan-3-ol.",
+    "why": [
+      "The continuous parent chain has five carbons and the OH group is attached to carbon 3: pentan-3-ol.",
+      "The continuous parent chain has five carbons and the OH group is attached to carbon 3: pentan-3-ol.",
+      "The continuous parent chain has five carbons and the OH group is attached to carbon 3: pentan-3-ol.",
+      "The continuous parent chain has five carbons and the OH group is attached to carbon 3: pentan-3-ol."
+    ]
+  },
+  {
+    "id": "c6assessmentq16",
+    "topic": "Alcohols",
+    "q": "What is the conjugate base formed when ethanol loses H⁺ from its OH group?",
+    "c": [
+      "CH₃CH₂OH₂⁺",
+      "CH₃CH₃",
+      "CH₃CH₂O⁻",
+      "CH₃COO⁻"
+    ],
+    a: 2,
+    "e": "Removing H⁺ from the O–H group of ethanol gives ethoxide, CH₃CH₂O⁻.",
+    "why": [
+      "Removing H⁺ from the O–H group of ethanol gives ethoxide, CH₃CH₂O⁻.",
+      "Removing H⁺ from the O–H group of ethanol gives ethoxide, CH₃CH₂O⁻.",
+      "Removing H⁺ from the O–H group of ethanol gives ethoxide, CH₃CH₂O⁻.",
+      "Removing H⁺ from the O–H group of ethanol gives ethoxide, CH₃CH₂O⁻."
+    ]
+  },
+  {
+    "id": "c6assessmentq17",
+    "topic": "Alcohols",
+    "q": "Which condensed formula represents 2-methylpropan-1-ol?",
+    "c": [
+      "CH₃CH₂CH₂CH₂OH",
+      "CH₃C(OH)(CH₃)CH₃",
+      "CH₃CH(OH)CH₂CH₃",
+      "CH₃CH(CH₃)CH₂OH"
+    ],
+    a: 3,
+    "e": "Propan-1-ol has a three-carbon parent with OH at C-1; adding methyl at C-2 gives CH₃CH(CH₃)CH₂OH.",
+    "why": [
+      "Propan-1-ol has a three-carbon parent with OH at C-1; adding methyl at C-2 gives CH₃CH(CH₃)CH₂OH.",
+      "Propan-1-ol has a three-carbon parent with OH at C-1; adding methyl at C-2 gives CH₃CH(CH₃)CH₂OH.",
+      "Propan-1-ol has a three-carbon parent with OH at C-1; adding methyl at C-2 gives CH₃CH(CH₃)CH₂OH.",
+      "Propan-1-ol has a three-carbon parent with OH at C-1; adding methyl at C-2 gives CH₃CH(CH₃)CH₂OH."
+    ]
+  },
+  {
+    "id": "c6assessmentq18",
+    "topic": "Alcohols",
+    "q": "Which statement best describes the acidity of simple alcohols?",
+    "c": [
+      "They are strong acids that completely ionize in water",
+      "They can never donate a proton",
+      "They are very weak acids, broadly comparable to water; acidity depends on structure and solvent",
+      "They are always much stronger acids than carboxylic acids"
+    ],
+    a: 2,
+    "e": "Simple alcohols are very weak acids. Their acidities are broadly comparable to water and depend on the particular molecule and solvent.",
+    "why": [
+      "Simple alcohols are very weak acids. Their acidities are broadly comparable to water and depend on the particular molecule and solvent.",
+      "Simple alcohols are very weak acids. Their acidities are broadly comparable to water and depend on the particular molecule and solvent.",
+      "Simple alcohols are very weak acids. Their acidities are broadly comparable to water and depend on the particular molecule and solvent.",
+      "Simple alcohols are very weak acids. Their acidities are broadly comparable to water and depend on the particular molecule and solvent."
+    ]
+  },
+  {
+    "id": "c6assessmentq19",
+    "topic": "Alcohols",
+    "q": "For a simple saturated alcohol where OH is the principal group, which parent should be chosen?",
+    "c": [
+      "The longest continuous carbon chain containing the OH-bearing carbon",
+      "The longest chain regardless of whether it contains the OH-bearing carbon",
+      "Any chain with the most substituents",
+      "The shortest chain containing a carbon atom"
+    ],
+    a: 0,
+    "e": "Choose the longest continuous carbon chain that includes the carbon bonded to the principal OH group; it can turn through a junction.",
+    "why": [
+      "Choose the longest continuous carbon chain that includes the carbon bonded to the principal OH group; it can turn through a junction.",
+      "Choose the longest continuous carbon chain that includes the carbon bonded to the principal OH group; it can turn through a junction.",
+      "Choose the longest continuous carbon chain that includes the carbon bonded to the principal OH group; it can turn through a junction.",
+      "Choose the longest continuous carbon chain that includes the carbon bonded to the principal OH group; it can turn through a junction."
+    ]
+  },
+  {
+    "id": "c6assessmentq20",
+    "topic": "Alcohols",
+    "q": "Which statement correctly describes hydrogen bonding involving dimethyl ether and water?",
+    "c": [
+      "Dimethyl ether can donate an O–H hydrogen bond because it has an OH group",
+      "Dimethyl ether can accept a hydrogen bond from water at its oxygen",
+      "Dimethyl ether has no oxygen and cannot accept a hydrogen bond",
+      "Water cannot donate hydrogen bonds"
+    ],
+    a: 1,
+    "e": "Dimethyl ether contains an oxygen with lone pairs, allowing it to accept a hydrogen bond from water. It has no O–H bond to donate one.",
+    "why": [
+      "Dimethyl ether contains an oxygen with lone pairs, allowing it to accept a hydrogen bond from water. It has no O–H bond to donate one.",
+      "Dimethyl ether contains an oxygen with lone pairs, allowing it to accept a hydrogen bond from water. It has no O–H bond to donate one.",
+      "Dimethyl ether contains an oxygen with lone pairs, allowing it to accept a hydrogen bond from water. It has no O–H bond to donate one.",
+      "Dimethyl ether contains an oxygen with lone pairs, allowing it to accept a hydrogen bond from water. It has no O–H bond to donate one."
+    ]
+  },
+  {
+    "id": "c6assessmentq21",
+    "topic": "Alcohols",
+    "q": "Which name matches CH₃CH₂CH(OH)CH(CH₂CH₃)CH₂CH₃?",
+    "c": [
+      "3-ethylhexan-4-ol",
+      "4-ethylhexan-3-ol",
+      "4-methylheptan-3-ol",
+      "4-ethylpentan-3-ol"
+    ],
+    a: 1,
+    "e": "The longest chain containing the OH-bearing carbon has six carbons. Numbering from the nearer end gives OH at C-3 and an ethyl substituent at C-4.",
+    "why": [
+      "The longest chain containing the OH-bearing carbon has six carbons. Numbering from the nearer end gives OH at C-3 and an ethyl substituent at C-4.",
+      "The longest chain containing the OH-bearing carbon has six carbons. Numbering from the nearer end gives OH at C-3 and an ethyl substituent at C-4.",
+      "The longest chain containing the OH-bearing carbon has six carbons. Numbering from the nearer end gives OH at C-3 and an ethyl substituent at C-4.",
+      "The longest chain containing the OH-bearing carbon has six carbons. Numbering from the nearer end gives OH at C-3 and an ethyl substituent at C-4."
+    ]
+  },
+  {
+    "id": "c6assessmentq22",
+    "topic": "Alcohols",
+    "q": "A student says that every compound with an OH group is an alcohol. Which example challenges this claim?",
+    "c": [
+      "Ethanol: OH bonded to a saturated carbon",
+      "Propan-2-ol: OH bonded to a saturated carbon",
+      "Phenol: OH bonded directly to an aromatic ring",
+      "Pentan-1-ol: OH bonded to a saturated carbon"
+    ],
+    a: 2,
+    "e": "Phenol has OH directly attached to an aromatic ring and is classified separately from the simple alcohols studied here.",
+    "why": [
+      "Phenol has OH directly attached to an aromatic ring and is classified separately from the simple alcohols studied here.",
+      "Phenol has OH directly attached to an aromatic ring and is classified separately from the simple alcohols studied here.",
+      "Phenol has OH directly attached to an aromatic ring and is classified separately from the simple alcohols studied here.",
+      "Phenol has OH directly attached to an aromatic ring and is classified separately from the simple alcohols studied here."
+    ]
+  },
+  {
+    "id": "c6assessmentq23",
+    "topic": "Alcohols",
+    "q": "Which condensed formula represents butan-2-ol?",
+    "c": [
+      "CH₃CH₂CH₂CH₂OH",
+      "CH₃CH(OH)CH₂CH₃",
+      "CH₃CH₂CH₂OH",
+      "CH₃C(OH)(CH₃)CH₃"
+    ],
+    a: 1,
+    "e": "Butan-2-ol has a four-carbon chain with the hydroxyl group at carbon 2: CH₃CH(OH)CH₂CH₃.",
+    "why": [
+      "Butan-2-ol has a four-carbon chain with the hydroxyl group at carbon 2: CH₃CH(OH)CH₂CH₃.",
+      "Butan-2-ol has a four-carbon chain with the hydroxyl group at carbon 2: CH₃CH(OH)CH₂CH₃.",
+      "Butan-2-ol has a four-carbon chain with the hydroxyl group at carbon 2: CH₃CH(OH)CH₂CH₃.",
+      "Butan-2-ol has a four-carbon chain with the hydroxyl group at carbon 2: CH₃CH(OH)CH₂CH₃."
+    ]
+  },
+  {
+    "id": "c6assessmentq24",
+    "topic": "Alcohols",
+    "q": "Two similar straight-chain alcohols each have one OH group. As their chains get longer, which trend is generally expected?",
+    "c": [
+      "Water solubility generally decreases and boiling point generally increases",
+      "Water solubility and boiling point both become zero",
+      "Water solubility generally increases and boiling point generally decreases",
+      "The OH group disappears as the chain grows"
+    ],
+    a: 0,
+    "e": "A longer hydrocarbon portion generally reduces water solubility; larger molecules also tend to have stronger dispersion forces and higher boiling points within this comparison.",
+    "why": [
+      "A longer hydrocarbon portion generally reduces water solubility; larger molecules also tend to have stronger dispersion forces and higher boiling points within this comparison.",
+      "A longer hydrocarbon portion generally reduces water solubility; larger molecules also tend to have stronger dispersion forces and higher boiling points within this comparison.",
+      "A longer hydrocarbon portion generally reduces water solubility; larger molecules also tend to have stronger dispersion forces and higher boiling points within this comparison.",
+      "A longer hydrocarbon portion generally reduces water solubility; larger molecules also tend to have stronger dispersion forces and higher boiling points within this comparison."
+    ]
+  },
+  {
+    "id": "c6assessmentq25",
+    "topic": "Alcohols",
+    "q": "Which statement correctly compares an alcohol and its alkoxide conjugate base?",
+    "c": [
+      "The alkoxide has gained H⁺ at oxygen",
+      "The alkoxide forms when the alcohol loses H⁺ from O–H",
+      "The alcohol and alkoxide differ only in carbon count",
+      "The alkoxide forms by removing a proton from a C–C bond"
+    ],
+    a: 1,
+    "e": "An alcohol ROH can donate H⁺ from its O–H group, forming its alkoxide conjugate base RO⁻.",
+    "why": [
+      "An alcohol ROH can donate H⁺ from its O–H group, forming its alkoxide conjugate base RO⁻.",
+      "An alcohol ROH can donate H⁺ from its O–H group, forming its alkoxide conjugate base RO⁻.",
+      "An alcohol ROH can donate H⁺ from its O–H group, forming its alkoxide conjugate base RO⁻.",
+      "An alcohol ROH can donate H⁺ from its O–H group, forming its alkoxide conjugate base RO⁻."
     ]
   }
 ];
